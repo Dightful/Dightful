@@ -1,16 +1,16 @@
-## Hi there 👋
+# Matthew Dawson
 
-<!--
-**Dightful/Dightful** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software developer interested in frontend development,
+mobile applications and algorithms.
 
-Here are some ideas to get you started:
+## 🌐 My Portfolio
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**[Visit my portfolio →](https://dightful.github.io)**
+
+Explore my projects, demonstrations and code snippets.
+
+## Featured Projects
+
+- [Route Looper](https://github.com/Dightful/RouteLooper)
+- [Genetic Algorithm Visualiser](https://github.com/Dightful/GeneticAlgorithmVisualiser)
+- [Enigma Machine](https://github.com/Dightful/EnigmaMachine)
